@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../imagens/logo.png" type="image/svg+xml">
+    <title>Renato Neto - Contato</title>
+    <link rel="stylesheet" href="../estilos/style.css">
+</head>
+
+<body>
+    <header>
+        <img src="../imagens/logo.png" alt="Logotipo Renato Neto">
+        <h1>Renato Neto</h1>
+        <p>Serviços em Tecnologia da Informação</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Sobre</a></li>
+            <li>
+                <a href="#">Serviços Disponíveis &rArr;</a>
+                <ul>
+                    <li><a href="desenvolvimento-web.html">Desenvolvimento de Software</a></li>
+                    <li><a href="assistencia-tecnica.html">Assistência Técnica</a></li>
+                </ul>
+            </li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <aside>
+        <h2>Contato direto</h2>
+        <address>
+            Email: rneto2601@gmail.com<br>
+            Telefone: (15) 99699-0056<br>
+        </address>
+    </aside>
+
+    <main>
+        <section>
+            <article>
+                <h2>Formulário de contato</h2>
+
+                <form id="formulario" onsubmit="mostrarDadosForm(event)">
+                    <fieldset>
+                        <legend>Preencha seus dados</legend>
+
+                        <label for="ipNome">Nome:</label>
+                        <input id="ipNome" name="nome" type="text" required>
+
+                        <label for="ipEmail">E-mail:</label>
+                        <input id="ipEmail" name="email" type="email" required>
+
+                        <label for="ipTelefone">Telefone:</label>
+                        <input id="ipTelefone" name="telefone" type="tel" required>
+
+                        <label for="ipData">Data para contato:</label>
+                        <input id="ipData" name="data" type="date" required>
+
+                        <label for="slAssunto">Assunto:</label>
+                        <select id="slAssunto" name="assunto">
+                            <option value="desenvolvimento">Desenvolvimento Web</option>
+                            <option value="assistencia">Assistência Técnica</option>
+                            <option value="orcamento">Orçamento</option>
+                            <option value="outros">Outros</option>
+                        </select>
+
+                        <p>Preferencia de contato:</p>
+                        <label for="rdEmail">
+                            <input id="rdEmail" name="preferencia" type="radio" value="Email" checked>
+                            Email
+                        </label>
+                        <label for="rdTelefone">
+                            <input id="rdTelefone" name="preferencia" type="radio" value="Telefone">
+                            Telefone
+                        </label>
+
+                        <label for="taMensagem">Mensagem:</label>
+                        <textarea id="taMensagem" name="mensagem" rows="5"></textarea>
+
+                        <label for="cbRetorno">
+                            <input id="cbRetorno" name="retorno" type="checkbox">
+                            Desejo receber retorno
+                        </label>
+
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpar</button>
+                    </fieldset>
+                </form>
+
+                <section id="resultado">
+                    <h2 id="resposta"></h2>
+                    <p id="pNome"></p>
+                    <p id="pEmail"></p>
+                    <p id="pTelefone"></p>
+                    <p id="pData"></p>
+                    <p id="pAssunto"></p>
+                    <p id="pPreferencia"></p>
+                    <p id="pMensagem"></p>
+                    <p id="pRetorno"></p>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://github.com/44neto" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/renato-barros-neto" target="_blank">LinkedIn</a>
+        <p>&copy; 2026 Renato Neto</p>
+    </footer>
+
+    <script src="../scripts/script.js"></script>
+</body>
+
+</html>
